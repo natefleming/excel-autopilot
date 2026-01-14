@@ -1,0 +1,25 @@
+# LangChain and LangGraph (v1.0+)
+langgraph>=1.0.6
+langchain>=1.2.3
+pydantic>=2.0.0
+
+# Databricks integration
+databricks-sdk>=0.77.0
+databricks-langchain>=0.12.1
+mlflow[databricks]>=3.8.1
+
+# Environment and utilities
+python-dotenv>=1.2.1
+loguru>=0.7.3
+
+# Excel processing
+openpyxl>=3.1.0
+pandas>=2.0.0
+
+# Data cleaning utilities
+thefuzz>=0.22.0
+python-Levenshtein>=0.25.0
+dateparser>=1.2.0
+
+# Code validation
+pyflakes>=3.0.0
